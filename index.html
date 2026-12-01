@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الاختبارات النهائية — الشريعة ١٤٤٨ هـ</title>
+  <meta name="description" content="جدول الاختبارات النهائية لقسم الشريعة للفصل الدراسي الأول من العام الجامعي ١٤٤٨ هـ — ثمانية مستويات، صيغتان (بالكوفي وبدون الكوفي)، ١٦٠جدول قابلة للعرض والتنزيل.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#catalog">تخطَّ إلى الجداول</a>
+
+  <header class="masthead">
+    <div class="masthead__container">
+      <h1 class="masthead__title reveal reveal--down">جدول الاختبارات النهائية لقسم الشريعة للفصل الدراسي الأول من العام الجامعي ١٤٤٨ هـ</h1>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="controls__container">
+      <div class="catalog-toolbar catalog-toolbar--center">
+        <div class="variant-switch" id="variant-switch" role="group" aria-label="اختر صيغة الخط">
+          <button class="variant-switch__btn active reveal" type="button" data-variant="kufi" aria-pressed="true" style="animation-delay:.08s">
+            <span class="variant-switch__ar">بالكوفي</span>
+          </button>
+          <button class="variant-switch__btn reveal" type="button" data-variant="nokufi" aria-pressed="false" style="animation-delay:.14s">
+            <span class="variant-switch__ar">بدون الكوفي</span>
+          </button>
+        </div>
+        <label class="search search--center reveal" for="search-input" style="animation-delay:.2s">
+          <svg class="search__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input class="search__input" id="search-input" type="search" placeholder="ابحث برقم الجدول — مثل 03" inputmode="numeric" autocomplete="off" spellcheck="false" aria-label="ابحث برقم الجدول">
+          <span class="search__hint" id="search-hint" aria-hidden="true">#</span>
+          <button class="search__clear" id="search-clear" type="button" aria-label="مسح البحث" hidden>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </label>
+        <span class="sr-only" id="search-live" role="status"></span>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="تصفية حسب المستوى"></div>
+    </div>
+  </div>
+
+  <main class="main" id="catalog">
+    <div class="main__container">
+
+      <p class="sr-only" id="gallery-status" aria-live="polite"></p>
+
+      <div class="gallery-meta">
+        <p class="gallery-count" id="gallery-count">
+          <span class="gallery-count__label">الجداول المعروضة</span>
+          <span class="gallery-count__num" id="gallery-count-num" dir="ltr">0 / 0</span>
+        </p>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div class="empty" id="empty-state">
+        <div class="empty__icon" aria-hidden="true">∅</div>
+        <p class="empty__title" id="empty-title">لا توجد نتائج</p>
+        <p class="empty__desc" id="empty-desc">أرقام الجداول من 01 إلى 10 — جرّب رقمًا في هذا النطاق.</p>
+        <button class="empty__btn" id="empty-reset" type="button">مسح البحث</button>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عارض الجداول">
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__content">
+      <button class="lightbox__close" id="lightbox-close" type="button" aria-label="إغلاق العارض">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="الجدول السابق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 6 9 12 15 18"></polyline></svg>
+      </button>
+      <div class="lightbox__image-wrapper" id="lightbox-wrapper">
+        <img class="lightbox__img" id="lightbox-img" alt="">
+        <div class="lightbox__error" id="lightbox-error" hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <p>تعذّر تحميل الصورة</p>
+          <button class="lightbox__retry" id="lightbox-retry" type="button">إعادة المحاولة</button>
+        </div>
+      </div>
+      <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="الجدول التالي">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"></polyline></svg>
+      </button>
+      <div class="lightbox__info">
+        <span class="lightbox__counter" id="lightbox-counter" dir="ltr"></span>
+        <span class="lightbox__name" id="lightbox-name"></span>
+        <a class="lightbox__download" id="lightbox-download" download href="#">تنزيل</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
