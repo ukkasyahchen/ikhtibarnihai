@@ -98,11 +98,11 @@ body::before{
 }
 .masthead__title{
   font-family:var(--font-ar);
-  font-size:clamp(.95rem,3.4vw,1.4rem);
-  font-weight:600;
-  line-height:1.6;
+  font-size:clamp(.68rem,1vw,.88rem);
+  font-weight:500;
+  line-height:1.5;
   color:var(--ink);
-  max-width:82ch;
+  max-width:100%;
   text-wrap:balance;
 }
 
@@ -681,7 +681,6 @@ body::before{
 @media(max-width:1200px){.gallery{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:900px){
   .gallery{grid-template-columns:repeat(3,1fr)}
-  .masthead__title{line-height:1.6}
 }
 @media(max-width:640px){
   .gallery{grid-template-columns:repeat(2,1fr);gap:10px}
